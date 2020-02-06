@@ -1,21 +1,23 @@
-2020-01-30
+# 2020-01-30
 
-Har gjort:
+## Har gjort:
 Gjort klart ER-Diagramet och skapat den färdiga databasen. Han även gjort så att man kan skapa låstas filer. Hjälpte även till att testa Elias hemsida genom att skapa ett konto och ladda upp några filer.
 
-Vad är svårt:
+## Vad är svårt:
 Inget är egentligen svårt, det är bara lite tråkigt att starta upp projektet och göra dem första sakerna så det går lite långsamt nu i början.
 
-Ska göras:
+## Ska göras:
 Nästa gång ska jag skapa filsystem och göra så att man kan ladda upp riktiga filer. Även påbörja någon form av CRUD.
 
-2020-02-06
+-----------------------------------------------------------------------------------------------------------------------
 
-Har gjort:
+# 2020-02-06
+
+## Har gjort:
 Gjort det möjligt att ladda upp filer. Dessa filer hamnar sedan i ett filystem under mappen korresponderande till använderens user_id. Det är även möjligt att ta bort filer, hittils är det inte möjligt att ändra på filnamnen o.s.v så en fullständig CRUD interface är ännu inte skapad.  
 
-Vad är svårt:
+## Vad är svårt:
 Jag hade lite problem med att ladda upp filer när en user var ny och inte ännu hade sin egen user_id mapp där deras filer laddas upp. Detta löste jag genom att skapa en funktion som både skapade mappen och sedan laddade upp filen. Detta gjordes med hjälp av rubys FileUtils klass. 
 
-Ska göras:
+## Ska göras:
 Nästa gång ska jag förhoppningsvis skapa en fil klass som kommer att sammanlänkas med databasen. Min förhoppning är att detta ska göra det lättare flr användare att dela filer med varandra. Fil klassen ska även kunna skapa unika url:s, ungefär som att "hämta en delbar länk" på dropbox eller google drive. Man kan därefter skicka den unika länker till folk som man ska ge tillgång till filen. Sedan ska jag även fixa många-till-många kardinalitet så att flera users kan ha tillgång till filerna direkt i sitt konto utan att använda den speciella länken.  

@@ -21,3 +21,16 @@ Jag hade lite problem med att ladda upp filer när en user var ny och inte ännu
 
 ## Ska göras:
 Nästa gång ska jag förhoppningsvis skapa en fil klass som kommer att sammanlänkas med databasen. Min förhoppning är att detta ska göra det lättare flr användare att dela filer med varandra. Fil klassen ska även kunna skapa unika url:s, ungefär som att "hämta en delbar länk" på dropbox eller google drive. Man kan därefter skicka den unika länker till folk som man ska ge tillgång till filen. Sedan ska jag även fixa många-till-många kardinalitet så att flera users kan ha tillgång till filerna direkt i sitt konto utan att använda den speciella länken.  
+
+-----------------------------------------------------------------------------------------------------------------------
+
+# 2020-02-20
+
+## Har gjort:
+Lagt del av koden i model.rb och skapat en File class som inte gör så mycket än.
+
+## Vad är svårt:
+Inte så mycket men jag hjälper folk mer än vad jag jobbar på mitt egna projekt så hinner inte med så mycket.
+
+## Ska göras:
+Fortsätta filklassen

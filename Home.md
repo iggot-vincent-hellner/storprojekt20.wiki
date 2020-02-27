@@ -34,3 +34,16 @@ Inte så mycket men jag hjälper folk mer än vad jag jobbar på mitt egna proje
 
 ## Ska göras:
 Fortsätta filklassen
+
+-----------------------------------------------------------------------------------------------------------------------
+
+# 2020-02-27
+
+## Har gjort:
+Bestämt mig för att inte ha en filklass eftersom det försvårar saker. Även om jag skulle vilja ha en klass som har ansvar för att skapa en unik url till filerna. Det blir svårare eftersom klasserna inte sparas när webbsidan stängs ner och därför hade jag behövt läsa in och återskapa klasserna från databasen och om all info ändå finns där kändes det onädigt att ha en klass med bara en metod när man istället kan ha en funktion. Jag har gjort så att när klasser skapas så synkroniseras filsystemet med databasen genom att även skapa en file entry i files table. Man kan även ta bort filer därifrån. Jag har även börjat med många till många kardinaliet genom att skapa en "share_file" funktion i model.rb. 
+
+## Vad är svårt:
+Inte så mycket
+
+## Ska göras:
+Göra klart många till många relationstabellen så att man kan börja dela filer. 

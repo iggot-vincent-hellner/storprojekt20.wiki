@@ -47,3 +47,18 @@ Inte så mycket
 
 ## Ska göras:
 Göra klart många till många relationstabellen så att man kan börja dela filer. 
+
+
+-----------------------------------------------------------------------------------------------------------------------
+
+# 2020-03-19
+
+## Har gjort:
+Gjort klart många-till-många relationstabellen och gjort så att man kan dela filer. Hittils är koden lite "hacky" eftersom jag tar fram filnmanet och via det kollar id:n på filen istället för att ta file_id direkt från databasen. Anledningen till detta är för att jag använder Dir.glob för att få fram filnamnen i mappen. Det jag istället bör göra är att ta filnamnen från databasen och skriva ut dem. Koden ser ut så eftersom jag inte hade filerna i databasen till en början.
+
+## Vad är svårt:
+Jag har skrivit koden lite wonky så jag borde fixa den så den blir lite mer stuckturerad innan jag fortsätter.
+
+## Ska göras:
+Fixa koden så den blir snyggare och lättare att bygga vidare på. Alltså arkitekturen på koden. Sen ska jag lägga till så att filerna kan delas med en unik url. Efter det ska jag lägga till felhantering eftersom det kommer krävas till url systemt så då kan jag lika gärna fixa fil-url systemt först och fixa all felhantering i ett svep. Måste även göra så att man kan byta filnamn (redigera delen av CRUD) och även göra så att man kan byta lösenord vilket också har att göra med CRUD.  
+

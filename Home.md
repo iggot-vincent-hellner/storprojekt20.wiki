@@ -62,3 +62,16 @@ Jag har skrivit koden lite wonky så jag borde fixa den så den blir lite mer st
 ## Ska göras:
 Fixa koden så den blir snyggare och lättare att bygga vidare på. Alltså arkitekturen på koden. Sen ska jag lägga till så att filerna kan delas med en unik url. Efter det ska jag lägga till felhantering eftersom det kommer krävas till url systemt så då kan jag lika gärna fixa fil-url systemt först och fixa all felhantering i ett svep. Måste även göra så att man kan byta filnamn (redigera delen av CRUD) och även göra så att man kan byta lösenord vilket också har att göra med CRUD.  
 
+-----------------------------------------------------------------------------------------------------------------------
+
+# 2020-04-02
+
+## Har gjort:
+Jag har skapat systemet för att kunna generara unika-urler till filerna, det som generaras har en extremt liten risk att inte vara unikt så jag måste dock lägga till en lite felhantering för att se så att den faktiskt är unik. Genom att gå till /file/:file_url så kan man se namnet på filen och man kan ladda ner den. Jag har även gjort så att folk som har filen delade till sig kan ladda ner den och se en eventuell url till den om en sådan har skapats av ägaren. Jag har även återskapat mitt er-diaram eftersom det förra försvann
+
+## Vad är svårt:
+Lite osäker på hur ER-diagrammet ska se ut när man har en 1 till många relation (alltså filägaren äger många filer) samtidigt som det finns en många till många relation mellan filerna och användarna (flera filer kan vara delade med flera användare). Men jag tror att det blev rätt.
+
+## Ska göras:
+Främst finslipning så som felhantering och en möjligthet att se alla filer som är publika för att kunna ladda ner dem. Även att man ska se storlek och filtyp på filen man laddar ner. Man ska även kunna byta lösenord och filnamn. Även Yardoc ska göras. 
+

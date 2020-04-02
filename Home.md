@@ -73,5 +73,5 @@ Jag har skapat systemet för att kunna generara unika-urler till filerna, det so
 Lite osäker på hur ER-diagrammet ska se ut när man har en 1 till många relation (alltså filägaren äger många filer) samtidigt som det finns en många till många relation mellan filerna och användarna (flera filer kan vara delade med flera användare). Men jag tror att det blev rätt.
 
 ## Ska göras:
-Främst finslipning så som felhantering och en möjligthet att se alla filer som är publika för att kunna ladda ner dem. Även att man ska se storlek och filtyp på filen man laddar ner. Man ska även kunna byta lösenord och filnamn. Även Yardoc ska göras. 
+Främst finslipning så som felhantering och en möjligthet att se alla filer som är publika för att kunna ladda ner dem. Även att man ska se storlek och filtyp på filen man laddar ner. Man ska även kunna byta lösenord och filnamn. Även Yardoc ska göras. Jag ska även se över så att jag använder RESTFUL fullt ut.
 

@@ -78,7 +78,7 @@ Främst finslipning så som felhantering och en möjligthet att se alla filer so
 
 -----------------------------------------------------------------------------------------------------------------------
 
-# 2020-04-02
+# 2020-04-23
 
 ## Har gjort:
 Gjort så att man kan se alla filer i en /file route. Även gjort en del felhantering och använt mig av before block för att få mer DRY kod. Även gjort så att visa users är premium och kan därmed ändra på alla filer, detta är son en admin roll men tyckte detta var lite roligare. 

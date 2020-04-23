@@ -75,3 +75,17 @@ Lite osäker på hur ER-diagrammet ska se ut när man har en 1 till många relat
 ## Ska göras:
 Främst finslipning så som felhantering och en möjligthet att se alla filer som är publika för att kunna ladda ner dem. Även att man ska se storlek och filtyp på filen man laddar ner. Man ska även kunna byta lösenord och filnamn. Även Yardoc ska göras. Jag ska även se över så att jag använder RESTFUL fullt ut.
 
+
+-----------------------------------------------------------------------------------------------------------------------
+
+# 2020-04-02
+
+## Har gjort:
+Gjort så att man kan se alla filer i en /file route. Även gjort en del felhantering och använt mig av before block för att få mer DRY kod. Även gjort så att visa users är premium och kan därmed ändra på alla filer, detta är son en admin roll men tyckte detta var lite roligare. 
+
+## Vad är svårt:
+Går lite långsamt fram men inget är svårt just nu
+
+## Ska göras:
+Yardoc samt cooldown och andra säkerhetsåtgärder. Slutligen kolla igenom allting och ändra lite småsaker så att den följer RESTFUL och liknande fullt ut, och även se så jag inte missat någonting.
+
